@@ -1,0 +1,23 @@
+{
+  "name": "oncourse",
+  "version": "1.0.0",
+  "description": "Exam prep inside Claude: practice real exam questions as graded quizzes, read lessons and review flashcards from Oncourse.",
+  "author": {
+    "name": "Oncourse",
+    "email": "hello@getoncourse.ai",
+    "url": "https://getoncourse.ai"
+  },
+  "homepage": "https://getoncourse.ai/plugins/",
+  "repository": "https://github.com/oncourse-tech/oncourse-mcp",
+  "license": "MIT",
+  "keywords": [
+    "education",
+    "exam-prep",
+    "usmle",
+    "nclex",
+    "lsat",
+    "cfa",
+    "flashcards",
+    "quiz"
+  ]
+}
