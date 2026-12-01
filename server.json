@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.oncourse-tech/oncourse",
+  "title": "Oncourse",
+  "description": "Exam practice questions, lessons and flashcards through a hosted MCP connection.",
+  "repository": {
+    "url": "https://github.com/oncourse-tech/oncourse-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.getoncourse.ai/mcp"
+    }
+  ]
+}
